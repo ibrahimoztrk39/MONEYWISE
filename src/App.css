@@ -1,0 +1,372 @@
+
+/* Main application layout */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  margin-left: 250px;
+}
+
+.page-content {
+  padding: 30px 40px;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+/* General page headings */
+.dashboard-header {
+  margin-bottom: 25px;
+}
+
+.dashboard-header h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.dashboard-header p {
+  color: #64748b;
+  margin-bottom: 0;
+}
+
+
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #1e293b;
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-brand {
+  margin-bottom: 45px;
+}
+
+.sidebar-brand h2 {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+.sidebar-brand span {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar-nav a {
+  color: #cbd5e1;
+  text-decoration: none;
+  padding: 12px 15px;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.sidebar-nav a:hover {
+  background-color: #334155;
+  color: white;
+}
+
+.sidebar-nav a.active {
+  background-color: #6366f1;
+  color: white;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+
+
+/* Top navigation bar */
+.navbar {
+  background-color: #ffffff;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.navbar h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 4px;
+}
+
+.navbar p {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 0;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #334155;
+  font-size: 14px;
+}
+
+.user-avatar {
+  width: 38px;
+  height: 38px;
+  background-color: #6366f1;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+
+
+/* Dashboard summary cards */
+.summary-card {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+  height: 100%;
+}
+
+.summary-title {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.summary-card h3 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+}
+
+.summary-card.balance {
+  border-left: 4px solid #6366f1;
+}
+
+.summary-card.income {
+  border-left: 4px solid #10b981;
+}
+
+.summary-card.expense {
+  border-left: 4px solid #ef4444;
+}
+
+
+
+/* Transaction table */
+.transaction-table {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+  overflow-x: auto;
+}
+
+.transaction-table h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+.transaction-table table {
+  margin-bottom: 0;
+  vertical-align: middle;
+}
+
+.transaction-table th {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.transaction-table td {
+  color: #334155;
+  font-size: 14px;
+}
+
+
+
+/* Transaction form */
+.transaction-form {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.transaction-form h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+.transaction-form .form-label {
+  color: #475569;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.transaction-form .form-control,
+.transaction-form .form-select {
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  padding: 10px 12px;
+}
+
+.transaction-form .form-control:focus,
+.transaction-form .form-select:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+
+
+/* Transaction form */
+.transaction-form {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.transaction-form h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+.transaction-form .form-label {
+  color: #475569;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.transaction-form .form-control,
+.transaction-form .form-select {
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  padding: 10px 12px;
+}
+
+.transaction-form .form-control:focus,
+.transaction-form .form-select:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+
+
+
+/* Keep transaction action buttons on one line */
+.transaction-table td:last-child {
+  white-space: nowrap;
+}
+
+.transaction-table td:last-child .btn {
+  margin-bottom: 4px;
+}
+
+
+
+/* Tablet layout */
+@media (max-width: 992px) {
+  .page-content {
+    padding: 25px 20px;
+  }
+
+  .main-content {
+    margin-left: 220px;
+  }
+
+  .sidebar {
+    width: 220px;
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 576px) {
+  .sidebar {
+    width: 70px;
+    padding: 20px 8px;
+    align-items: center;
+  }
+
+  .sidebar-brand h2 {
+    font-size: 10px;
+    letter-spacing: 0;
+  }
+
+  .sidebar-brand span,
+  .sidebar-footer {
+    display: none;
+  }
+
+  .sidebar-nav {
+    width: 100%;
+  }
+
+  .sidebar-nav a {
+    padding: 10px 2px;
+    text-align: center;
+    font-size: 11px;
+    overflow-wrap: anywhere;
+  }
+
+  .main-content {
+    margin-left: 70px;
+  }
+
+  .page-content {
+    padding: 15px 10px;
+  }
+
+  .navbar {
+    padding: 15px;
+  }
+
+  .navbar h3 {
+    font-size: 16px;
+  }
+
+  .navbar-right {
+    font-size: 12px;
+  }
+
+  .summary-card {
+    padding: 18px;
+  }
+}
