@@ -1,16 +1,93 @@
-# React + Vite
+# MONEYWISE – Kişisel Finans ve Gider Takip Uygulaması
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+MONEYWISE, kullanıcıların kişisel gelir ve giderlerini takip etmelerini, aylık bütçelerini yönetmelerini ve finansal durumlarını görsel olarak analiz etmelerini sağlayan React tabanlı bir web uygulamasıdır.
 
-Currently, two official plugins are available:
+## Proje Hakkında
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+MONEYWISE ile kullanıcılar gelir ve gider işlemlerini kolayca kaydedebilir, işlemlerini kategorilere göre filtreleyebilir ve aylık harcamalarını belirledikleri bütçe limitleriyle karşılaştırabilir.
 
-## React Compiler
+Uygulama, verileri tarayıcının LocalStorage alanında saklayarak sayfa yenilendiğinde veya uygulama içerisinde farklı sayfalara geçildiğinde verilerin korunmasını sağlar.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Özellikler
 
-## Expanding the ESLint configuration
+### 1. Dashboard
+- Aylık toplam gelir ve gider takibi.
+- Güncel bakiye hesaplama.
+- Harcamaların kategorilere göre grafiksel gösterimi.
+- Son işlemlerin görüntülenmesi.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 2. İşlem Yönetimi (Transactions)
+- Yeni gelir ve gider işlemi ekleme.
+- Mevcut işlemleri düzenleme ve silme.
+- İşlemleri açıklamalarına göre arama.
+- Kategori ve işlem türüne göre filtreleme.
+- İşlem tarihi, kategorisi ve tutarının görüntülenmesi.
+
+### 3. Bütçe Yönetimi (Budgets)
+- Kategorilere göre aylık bütçe oluşturma.
+- Bütçeleri silme.
+- Gerçekleşen harcamaların otomatik hesaplanması.
+- Bütçe kullanım oranlarının görüntülenmesi.
+- Bütçe limitine yaklaşma ve limit aşımı uyarıları.
+
+### 4. Ayarlar (Settings)
+- Uygulamada saklanan tüm işlem ve bütçe verilerini temizleme.
+- Veri silme işlemi öncesinde kullanıcıdan onay alma.
+
+## Kullanılan Teknolojiler
+
+- **HTML5** – Sayfa yapısı
+- **CSS3** – Tasarım ve stillendirme
+- **JavaScript (ES6+)** – Uygulama mantığı
+- **React** – Kullanıcı arayüzü geliştirme
+- **Vite** – Geliştirme ortamı ve proje kurulumu
+- **Bootstrap 5** – Responsive tasarım ve bileşenler
+- **React Router** – Sayfalar arası yönlendirme
+- **Recharts** – Veri görselleştirme
+- **LocalStorage** – Tarayıcıda veri saklama
+
+## Kurulum
+
+Projeyi bilgisayarınızda çalıştırmak için aşağıdaki adımları izleyebilirsiniz.
+
+**1. Repository'yi klonlayın:**
+
+```bash
+git clone https://github.com/KULLANICI_ADINIZ/MONEYWISE.git
+```
+
+**2. Proje klasörüne gidin:**
+
+```bash
+cd MONEYWISE
+```
+
+**3. Gerekli paketleri yükleyin:**
+
+```bash
+npm install
+```
+
+**4. Geliştirme sunucusunu başlatın:**
+
+```bash
+npm run dev
+```
+
+Uygulamayı terminalde belirtilen yerel adres üzerinden tarayıcınızda açabilirsiniz.
+
+## Veri Saklama
+
+MONEYWISE herhangi bir backend veya veritabanı kullanmamaktadır. İşlem ve bütçe verileri tarayıcının LocalStorage alanında saklanır.
+
+Bu nedenle veriler aynı tarayıcı ve cihaz üzerinde korunur; farklı cihazlar arasında otomatik senkronizasyon yapılmaz.
+
+## Para Birimi
+
+Uygulamada kullanılan para birimi Türk Lirası (₺) olarak belirlenmiştir.
+
+## Geliştirici
+
+**İbrahim Öztürk**
+
+Kişisel finans yönetimini kolaylaştırmak amacıyla geliştirilmiştir.
